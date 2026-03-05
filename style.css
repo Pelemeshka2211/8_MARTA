@@ -1,0 +1,93 @@
+/* Общие стили */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #ff9ecf, #ffd6e7, #f8b6ff);
+    color: #5a2a4a;
+    text-align: center;
+}
+
+/* Заголовок */
+header {
+    padding: 40px 20px;
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(6px);
+    border-bottom: 2px solid #ffc0da;
+}
+
+header h1 {
+    font-size: 3em;
+    margin: 0;
+    color: #d63384;
+}
+
+/* Основной блок */
+main {
+    padding: 40px 20px;
+}
+
+/* Карточка поздравления */
+.card {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+}
+
+/* Текст */
+.card p {
+    font-size: 1.2em;
+    line-height: 1.6;
+}
+
+/* Кнопка */
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    border-radius: 25px;
+    background: linear-gradient(45deg, #ff4da6, #c44dff);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: linear-gradient(45deg, #ff2f92, #a82dff);
+    transform: scale(1.05);
+}
+
+/* Анимация цветочков */
+.flower {
+    position: fixed;
+    top: -10px;
+    font-size: 24px;
+    animation: fall 8s linear infinite;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-10px) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Футер */
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background: rgba(255,255,255,0.5);
+    font-size: 0.9em;
+}
